@@ -4,7 +4,8 @@
 /node_modules
 /.pnp
 .pnp.js
-.yarn/install-state.gz
+# Yarn PnP / unplugged (binaries can exceed GitHub 100MB limit)
+.yarn/
 
 # testing
 /coverage
